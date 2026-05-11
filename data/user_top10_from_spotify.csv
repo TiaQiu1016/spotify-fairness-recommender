@@ -1,0 +1,1001 @@
+user_id,track_rank,track_name,artist_name,genre,play_count
+user_001,1,Immortal - Edited Version,Kid Cudi,rap,33
+user_001,2,Photograph,Ed Sheeran,pop,11
+user_001,3,Marian - Version,Sisters of Mercy,pop,194
+user_001,4,Send It On,D'Angelo,r&b,75
+user_001,5,Suedehead - 2011 Remaster,Morrissey,rock,67
+user_001,6,Drive,Oh Wonder,pop,62
+user_001,7,"Denise, Don’t Wanna See You Cry",Night Moves,pop,40
+user_001,8,18 and Life,Skid Row,rock,193
+user_001,9,Ready or Not,Fugees,rap,31
+user_001,10,winter in rio,Wun Two,latin,178
+user_002,1,Cruel (feat. ZAYN),Snakehips,pop,144
+user_002,2,Al Natural (feat. Yandel),Tego Calderon,latin,27
+user_002,3,Grammys,Drake,rap,156
+user_002,4,Oh Boy,Cam’ron,r&b,113
+user_002,5,La Dueña del Swing,Los Hermanos Rosario,latin,13
+user_002,6,This Is Gospel,Panic! At The Disco,pop,12
+user_002,7,New Sky (feat. Kadhja Bonet),SiR,r&b,28
+user_002,8,No One,Alicia Keys,edm,60
+user_002,9,Imaginate,Wisin & Yandel,latin,64
+user_002,10,Pwa,5th Ward Boyz,rap,134
+user_003,1,I Swear,Zee Krayski,edm,11
+user_003,2,Meister Yoda,Azet,rap,148
+user_003,3,Dollaz + Sense,DJ Quik,rap,55
+user_003,4,"Good to Be Home (feat. Tom Misch, Loyle Carner & Rebel Kleff)",Barney Artist,pop,188
+user_003,5,Belong,TENDER,pop,171
+user_003,6,Step Back,Black Paisley,rock,184
+user_003,7,Who Shot Ya? - 2007 Remaster,The Notorious B.I.G.,rap,144
+user_003,8,Want You,Erkki.R,edm,112
+user_003,9,Dembow,Danny Ocean,latin,61
+user_003,10,Strangers,Bad Actor,pop,119
+user_004,1,Otra Noche Más - Remix,Jay Wheeler,latin,76
+user_004,2,Talk About It,Mike Perry,pop,6
+user_004,3,Wild Mind (feat. Tiffany Blom),Jay Hardway,edm,199
+user_004,4,Oversized,Kramder,edm,45
+user_004,5,Count On You,Paperwhite,pop,183
+user_004,6,537 C U B A,Orishas,r&b,113
+user_004,7,Hey Mr. D.J.,Zhané,r&b,92
+user_004,8,Inolvidable,Farruko,latin,76
+user_004,9,Un Beso de Su Boca,Maía,latin,44
+user_004,10,With Or Without You - Remastered,U2,rock,60
+user_005,1,Ojos Chinos,El Gran Combo De Puerto Rico,latin,91
+user_005,2,I Feel So Bad,Kungs,pop,31
+user_005,3,Smoke on the Water - 2012 Remaster,Deep Purple,rock,28
+user_005,4,100 Shooters (feat. Meek Mill),Future,rap,102
+user_005,5,Scars (Come With Livin') - Neon Feather Remix,TobyMac,pop,29
+user_005,6,The Will To Live,Ben Harper,rock,96
+user_005,7,Travelin' Band,Creedence Clearwater Revival,rock,93
+user_005,8,The Nights,Avicii,pop,159
+user_005,9,No Place Like Home (feat. Rosette) - Radio Edit,Blasterjaxx,edm,72
+user_005,10,Timber (feat. Ke$ha),Pitbull,pop,16
+user_006,1,Gir Dig,Camilo & Grande,latin,122
+user_006,2,First Finale,オメガトライブ,rock,142
+user_006,3,Don’t You Want My Love,Moodymann,edm,36
+user_006,4,Walls - Joris Voorn Remix,Yotto,edm,101
+user_006,5,Palace/Curse,The Internet,r&b,25
+user_006,6,Touch,Great Good Fine Ok,pop,146
+user_006,7,As Long As You Love Me,Justin Bieber,pop,80
+user_006,8,Perdido En Tus Ojos,Don Omar,latin,165
+user_006,9,Get Upset,Soy Christmas,pop,163
+user_006,10,Down To This,Chuckie,edm,97
+user_007,1,Wanna Remind You,Dizzy Wright,r&b,54
+user_007,2,Ipagpatawad Mo,Mayonnaise,rock,185
+user_007,3,Las Horas,Young L3x,latin,22
+user_007,4,U Played (feat. Lil Baby),Moneybagg Yo,rap,16
+user_007,5,Shoot to Thrill,Halestorm,rock,174
+user_007,6,Upside Down (Radio Edit),Wolfgang Lohr,edm,63
+user_007,7,Breathe Again,Toni Braxton,r&b,79
+user_007,8,Last Forever,Dye O,latin,25
+user_007,9,Ms. Jackson,OutKast,rap,64
+user_007,10,MONSTERS,Shinedown,rock,30
+user_008,1,Balsero,Tony Avila,r&b,76
+user_008,2,Ready Or Not,After 7,r&b,121
+user_008,3,Satellite,Tritonal,edm,167
+user_008,4,Make A Move,EMMA WAHLIN,pop,98
+user_008,5,Ann Wants to Dance,Papooz,rock,46
+user_008,6,Finally Yours,Giovanca,r&b,99
+user_008,7,Closely,August Roads,pop,95
+user_008,8,Walk Of Life,Dire Straits,rock,58
+user_008,9,Part Of Me,Katy Perry,pop,176
+user_008,10,The Sign,R.I.O.,edm,73
+user_009,1,Alocao (With Bad Gyal),Omar Montes,latin,179
+user_009,2,Teach U a Lesson,Robin Thicke,r&b,170
+user_009,3,Paper Cuts,Dave,rap,23
+user_009,4,Not Alone,Brian McKnight,r&b,160
+user_009,5,Let Me Love You - Sean Paul Remix,DJ Snake,pop,167
+user_009,6,Peaches and Cream,112,r&b,48
+user_009,7,Out Of Control,LOOPERS,edm,141
+user_009,8,Iggy SZN,Iggy Azalea,rap,191
+user_009,9,Sobredosis,Axel White,latin,67
+user_009,10,Hang,DAVI,edm,46
+user_010,1,Locos Dementes,Gusi,latin,102
+user_010,2,Lidl,MZ,r&b,74
+user_010,3,Sign of the Times,Harry Styles,rock,168
+user_010,4,Everyday,Lucy Pearl,r&b,181
+user_010,5,En La Disco,"Tito ""El Bambino""",latin,147
+user_010,6,La Mejor Versión de Mi - Remix,Natti Natasha,latin,61
+user_010,7,Do It Again,オメガトライブ,rock,180
+user_010,8,Moves,Hp Boyz,rap,88
+user_010,9,Destination Calabria (Edit),Alex Gaudino,edm,19
+user_010,10,Run To The Hills,Iron Maiden,rock,63
+user_011,1,Vacation,Derin Falana,r&b,13
+user_011,2,No Idea,Don Toliver,latin,85
+user_011,3,If I Lose Myself - Alesso vs OneRepublic,OneRepublic,edm,107
+user_011,4,Good Vibes Soldier (feat. Head Quattaz),KSHMR,edm,73
+user_011,5,Same Yung Nigga (feat. Playboi Carti),Gunna,r&b,21
+user_011,6,Dos Locos,Monchy & Alexandra,latin,59
+user_011,7,Shoulder Lean (feat. T.I.),Young Dro,rap,150
+user_011,8,Open Arms,PRETTYMUCH,r&b,188
+user_011,9,You Ain't Seen Nothing Yet,Bachman-Turner Overdrive,rock,85
+user_011,10,We Ready,Archie Eversole,rap,59
+user_012,1,Soltera - Remix,Lunay,latin,132
+user_012,2,far away from here,yaeow,pop,106
+user_012,3,Intoxicated - Radio Edit,Martin Solveig,pop,169
+user_012,4,Røgmaskine - Edit,Morten Hampenberg & Alexander Brown,edm,122
+user_012,5,Say the Word,Emily Vaughn,pop,41
+user_012,6,Muthaf**ka Up,Tyga,rap,72
+user_012,7,Domino Dancing,Pet Shop Boys,rock,40
+user_012,8,FLASH,X1,pop,68
+user_012,9,Calma - Remix,Pedro Capó,latin,195
+user_012,10,Cell - Album Edit,Julian Calor,edm,148
+user_013,1,Walk Away,LANY,pop,72
+user_013,2,Illusion,VIVID,edm,196
+user_013,3,Unsolved Mysteries,South Circle,rap,154
+user_013,4,Ha Leh Lou Ya,Robin Schulz,latin,114
+user_013,5,C.U.B.A,Calvin Harris,edm,154
+user_013,6,Worth It,Fifth Harmony,edm,107
+user_013,7,On The Streets of Dún Laoghaire - Boonz Remix,Broken Legacy,latin,97
+user_013,8,Where Have All the Good Times Gone,The Kinks,rock,61
+user_013,9,Somebody Told Me,The Killers,pop,40
+user_013,10,I Just Want You,Caleb Hawley,r&b,135
+user_014,1,Try Me,T.K. Soul,rap,28
+user_014,2,Easy Does It,Wildstreet,rap,198
+user_014,3,Jacked Up,Reebs,edm,17
+user_014,4,Do Your Thing - Radio Edit,Dbstf,edm,33
+user_014,5,Hear Me Bumpin,Miami Bass Tracks,rap,44
+user_014,6,Reckless,Hardwell,edm,165
+user_014,7,Like I Do,David Guetta,pop,45
+user_014,8,Here I Go Again 87 - 2017 Remastered Version,Whitesnake,rock,179
+user_014,9,Me Encanta,Logan Romero,latin,113
+user_014,10,Pony - Single Version,Ginuwine,r&b,157
+user_015,1,Bandito,Enzo Dong,rap,103
+user_015,2,Rock Candy,Montrose,rock,102
+user_015,3,Playinwitme (feat. Kehlani),KYLE,r&b,157
+user_015,4,5 8 6 - Live,New Order,pop,124
+user_015,5,Looking At Me,Skytech,edm,140
+user_015,6,Everybody Wants To Rule The World,Tears For Fears,rock,69
+user_015,7,Milk Man 2019,KAAZE,edm,146
+user_015,8,Insane in the Brain,Cypress Hill,rap,7
+user_015,9,Black Betty,Ministry & Co-Conspirators,rap,179
+user_015,10,I Seen A Man Die,Scarface,rap,189
+user_016,1,The One and Only,DJ F.R.A.N.K,edm,179
+user_016,2,Fire In My Soul,Oliver Heldens,pop,142
+user_016,3,Messiah,Klingande,latin,197
+user_016,4,Somebody Else,The 1975,r&b,73
+user_016,5,Good For You,Jack Vallier,r&b,169
+user_016,6,Ela É do Tipo (feat. Drake) - Remix,MC Kevin o Chris,latin,92
+user_016,7,Paradise,Coldplay,pop,33
+user_016,8,Barbie Doll,THE TRASH MERMAIDS,rap,80
+user_016,9,Get To The Bag,JY MNTL,r&b,116
+user_016,10,Me Enamora - MTV Unplugged,Juanes,latin,45
+user_017,1,Raw Power - Iggy Pop Mix,The Stooges,rock,5
+user_017,2,I Blame You,Ledisi,r&b,189
+user_017,3,Personality,Mr. WildFire,edm,189
+user_017,4,A Dream Is A Wish Your Heart Makes,Vinil,pop,72
+user_017,5,Who Can It Be Now?,Men At Work,rock,133
+user_017,6,Too Much,Curbi,edm,200
+user_017,7,Real Games,Lucky Daye,r&b,50
+user_017,8,Never Gonna Give You Up,Rick Astley,pop,134
+user_017,9,Alone Tonight,Maxwell Luke,pop,32
+user_017,10,7 Eleven (2010 Re. Vision),David Tort,edm,165
+user_018,1,ANSIA NO,FSK SATELLITE,rap,168
+user_018,2,SPOTLIGHT,eill,pop,134
+user_018,3,Paradise,Khalid,r&b,160
+user_018,4,Howlin' for You,Kylie Auldist,r&b,55
+user_018,5,Better Give U Up,FKJ,r&b,44
+user_018,6,Detroit Rock City,KISS,rock,100
+user_018,7,Snatch,Bassjackers,edm,200
+user_018,8,HIT THE LOTTO,GAWVI,edm,46
+user_018,9,Aprendiz,Ale Aguirre,latin,143
+user_018,10,Summer Of '69 - MTV Unplugged Version,Bryan Adams,latin,140
+user_019,1,Gotta Find A Way,Frank Mccomb,r&b,5
+user_019,2,Boredom (feat. Rex Orange County & Anna of the North),"Tyler, The Creator",r&b,158
+user_019,3,How You Want It (feat. Jae Mazor),Fayn,pop,87
+user_019,4,Miami 82 - Vocal Radio Mix,Syn Cole,edm,130
+user_019,5,Daylight,Matt and Kim,pop,9
+user_019,6,Why Me?,Reggie P,rap,33
+user_019,7,Torn to Pieces,Pop Evil,rock,97
+user_019,8,Under The Knife,Rise Against,rock,83
+user_019,9,Ursa Major - Pad One Rmx,Audio Storm,edm,66
+user_019,10,Calabria - Firebeatz Remix,Rune RK,edm,19
+user_020,1,男と女,Junko Ohashi,rock,150
+user_020,2,Despacito (Featuring Daddy Yankee),Luis Fonsi,latin,25
+user_020,3,Do Jeito Que Você Quiser,Fe Ribeiro,rap,26
+user_020,4,You Spin Me Round (Like a Record),Dead Or Alive,pop,192
+user_020,5,Kisha,Lil Wayne,rap,129
+user_020,6,Stupida Allegria,Emma,r&b,22
+user_020,7,Believer,Major Lazer,edm,199
+user_020,8,Here We Go Again,DJ Den,edm,141
+user_020,9,You Ain't Know,Birdman,rap,37
+user_020,10,We Got This - Futuristic Polar Bears Edit,Wolfpack,edm,37
+user_021,1,Tú No Amas,Mambo Kingz,latin,126
+user_021,2,Nakamarra (feat. Q-Tip),Hiatus Kaiyote,r&b,145
+user_021,3,emotion,lovelytheband,pop,47
+user_021,4,Rhyme Or Reason,Eminem,pop,72
+user_021,5,Years,Astrid S,r&b,140
+user_021,6,No More (Cuban Linx 2000) (feat. Ghostface Killah & Raekwon),Ruff Endz,r&b,160
+user_021,7,Trust Nobody,Cashmere Cat,edm,113
+user_021,8,"Givenchy Bag (feat. Future, Nafe Smallz & Chip)",Wiley,rap,59
+user_021,9,All Your Days,Shallou,pop,143
+user_021,10,Pa Mi,Lyanno,rap,198
+user_022,1,Pieces,Eylie,r&b,181
+user_022,2,Other Side Of The Game,Erykah Badu,r&b,56
+user_022,3,Say Less,Lisi,rap,187
+user_022,4,Tonight,Upchurch,rap,84
+user_022,5,"Girls, Girls, Girls",Mötley Crüe,rock,107
+user_022,6,It's a Long Way to the Top (If You Wanna Rock 'N' Roll),AC/DC,rock,176
+user_022,7,me & ur ghost,blackbear,edm,171
+user_022,8,POWER,Türküm,rap,100
+user_022,9,Home Sweet Home,Mötley Crüe,rock,117
+user_022,10,New Sky (feat. Kadhja Bonet),SiR,r&b,137
+user_023,1,NI BIEN NI MAL,Bad Bunny,rap,35
+user_023,2,Burnin' for You,Blue Öyster Cult,rock,68
+user_023,3,Snowstorm,Borgore,edm,62
+user_023,4,If I Were a Boy,Beyoncé,r&b,21
+user_023,5,That's Just Me,Ameba,rap,91
+user_023,6,Burning Bridges (Fakear Remix),Patrice,edm,10
+user_023,7,Desperado - 2013 Remaster,Eagles,rock,155
+user_023,8,The Kill,Thirty Seconds To Mars,rock,146
+user_023,9,Dancing in the Moonlight,Jubël,pop,63
+user_023,10,Badman,Sunnery James & Ryan Marciano,latin,155
+user_024,1,Ella Tiene Novio - Remix,"Drako ""El Principe""",latin,6
+user_024,2,Bones,Young Guns,rock,23
+user_024,3,The Watcher,Dr. Dre,rap,186
+user_024,4,Five Minutes to Midnight,Boys Like Girls,pop,166
+user_024,5,Transformation,Dj Electrocimatic,edm,20
+user_024,6,It Ends Tonight - Acoustic Version,The All-American Rejects,latin,63
+user_024,7,"Two, Three, Four (Elektro Mix)",Michael Mind,edm,22
+user_024,8,Watermelon Sugar,Harry Styles,r&b,13
+user_024,9,Reach 4 Freedom - DF's Vocal Mix,Dennis Ferrer,edm,89
+user_024,10,Respiração,Ley Line,latin,23
+user_025,1,Slam Dunk (Way To Go!),Quiet Riot,rock,65
+user_025,2,1998 (mam to we krwi),Bedoes,rap,76
+user_025,3,Share My World,Mary J. Blige,r&b,176
+user_025,4,Calling Out - Original Mix,Dyro,edm,129
+user_025,5,Dancing Cheek to Cheek - Remix by Sefi Carmel Feat. Gani Tamir,Fred A. Staire,edm,59
+user_025,6,Si Te Lastime,Seven Kayne,rap,143
+user_025,7,HUMBLE.,Kendrick Lamar,rap,38
+user_025,8,What's Your Name,Lynyrd Skynyrd,rock,190
+user_025,9,T.N.T.,AC/DC,rock,151
+user_025,10,Linger,The Cranberries,rock,152
+user_026,1,Old Guitar,BUNT.,latin,67
+user_026,2,Full Moon,DREAMCATCHER,edm,126
+user_026,3,Sunset Under Palms,Sole Sole,latin,109
+user_026,4,Drunk All the Time (feat. Simon Lord),Dillon Francis,pop,53
+user_026,5,Mamo,Florian Picasso,edm,29
+user_026,6,Vendetta,KILLY,rap,29
+user_026,7,Don't Let Me Down (feat. SevenEver),Coast,edm,173
+user_026,8,Gin Tonic,Parov Stelar,edm,115
+user_026,9,Kung Fu,Dr. Fresch,edm,95
+user_026,10,Nadita,Las Villa,latin,113
+user_027,1,Catch,Dresses,pop,124
+user_027,2,Rite of Passage - Original Mix,Sunar,edm,191
+user_027,3,You Said,heartbreaker,r&b,18
+user_027,4,Scars To Your Beautiful - NOTD Remix,Alessia Cara,edm,177
+user_027,5,ILYSB,LANY,latin,172
+user_027,6,Darkside,Alan Walker,pop,170
+user_027,7,Neighbour,Verses,pop,30
+user_027,8,I Want U,Loosid,edm,20
+user_027,9,Ayy Macarena,Tyga,r&b,108
+user_027,10,all my friends,21 Savage,rap,191
+user_028,1,Dreams,Van Halen,rock,32
+user_028,2,Good Drank,2 Chainz,rap,68
+user_028,3,Yellow Hearts,Ant Saunders,latin,54
+user_028,4,Happy Now,Kygo,pop,53
+user_028,5,Girl On Fire,Alicia Keys,pop,142
+user_028,6,Stupid for You,Waterparks,pop,119
+user_028,7,Bump n' Grind,R. Kelly,r&b,40
+user_028,8,Treat U Right,H-Town,r&b,113
+user_028,9,Kiss,Prince,pop,51
+user_028,10,Dripping,Dalua,rap,76
+user_029,1,Lean On,Campsite Dream,edm,68
+user_029,2,Stay The Same - Dave Ruthwell & Mr. Sid Remix,Sonic Snares,edm,24
+user_029,3,Hustler,Only1Tipy,pop,118
+user_029,4,Vibin' Out with ((( O ))),FKJ,r&b,145
+user_029,5,Say My Name (feat. Bebe Rexha & J Balvin) - Lucas & Steve Remix,David Guetta,pop,30
+user_029,6,Gucci Gang,Lil Pump,rap,17
+user_029,7,Best Part (feat. H.E.R.),Daniel Caesar,r&b,171
+user_029,8,Breathe,Electric Shore,pop,143
+user_029,9,Candy On The Dancefloor,Tujamo,edm,8
+user_029,10,Joy - Original Mix,Mizbee,latin,28
+user_030,1,Reggaeton en Paris,Ozuna,latin,197
+user_030,2,U Send Me Swingin',Mint Condition,r&b,65
+user_030,3,Burn The World,Dominix,edm,47
+user_030,4,Complicated (feat. Kiiara) - Brennan Heart Remix,Dimitri Vegas & Like Mike,edm,109
+user_030,5,Do You Remember,Ballin Entertainment,latin,129
+user_030,6,Conga,Gloria Estefan,latin,128
+user_030,7,The Pledge Remix,Irv Gotti,r&b,59
+user_030,8,Going Back To Cali,The Notorious B.I.G.,rap,107
+user_030,9,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone,pop,20
+user_030,10,HIGHEST IN THE ROOM,Travis Scott,r&b,47
+user_031,1,Shutter Island,Jessie Reyez,r&b,5
+user_031,2,Don't give up on us,David Soul,rock,104
+user_031,3,Complicated,Rihanna,latin,72
+user_031,4,Still Waiting,Sum 41,rock,121
+user_031,5,MZRY,Crown The Empire,rock,78
+user_031,6,Brick House,Commodores,r&b,113
+user_031,7,Lift Me Up,Five Finger Death Punch,rock,183
+user_031,8,Merry Christmas (feat. D. Scott),Jermaine Hardsoul,r&b,192
+user_031,9,Boredom (feat. Rex Orange County & Anna of the North),"Tyler, The Creator",r&b,147
+user_031,10,RedRover,BONES,rap,174
+user_032,1,Война,Basta,rap,129
+user_032,2,Digital Love,Daft Punk,pop,44
+user_032,3,Lust For Life,Iggy Pop,r&b,53
+user_032,4,Damage,Ol' Dirty Bastard,rap,80
+user_032,5,Al Andalus - Live,Miguel Rios,rock,60
+user_032,6,HUMBLE.,Kendrick Lamar,rap,19
+user_032,7,Belong With You,Blackcode,edm,153
+user_032,8,Cigarros y Tragos,Los Espiritus,latin,193
+user_032,9,Dreckstück,Centhron,pop,143
+user_032,10,Not Enough,Rei Yasuda,pop,20
+user_033,1,The Return,Logic,rap,85
+user_033,2,The Seeker - Edit,The Who,rock,19
+user_033,3,Ghetto Bird - Remastered,Ice Cube,rap,17
+user_033,4,Adicto (with Anuel AA & Ozuna),Tainy,latin,154
+user_033,5,What's Goin' On,Vigiland,edm,127
+user_033,6,Cocaine,Logic,rap,133
+user_033,7,Lights & Thunder - Club Mix,Gareth Emery,edm,140
+user_033,8,Casanova,Levert,r&b,45
+user_033,9,Honey Dip - Radio Edit,Portrait,r&b,19
+user_033,10,(Don't Fear) The Reaper,Blue Öyster Cult,rock,135
+user_034,1,Say Something,A Great Big World,r&b,52
+user_034,2,Usagi Funk,Night Tempo,r&b,22
+user_034,3,Boots,Greyson Chance,pop,157
+user_034,4,What Difference Does It Make? - 2011 Remaster,The Smiths,rock,22
+user_034,5,You Could Be Mine,Guns N' Roses,rock,177
+user_034,6,broken,lovelytheband,pop,65
+user_034,7,Enough to Believe - Jamie Jones Remix,Bob Moses,edm,108
+user_034,8,Wolf Totem (feat. Jacoby Shaddix of Papa Roach),The HU,rock,35
+user_034,9,Suicidal,YNW Melly,rap,150
+user_034,10,Feel Alive,Trazmo,edm,68
+user_035,1,Pinocchio,Ron Suno,rap,157
+user_035,2,Pegao,CNCO,latin,15
+user_035,3,Duro,Vikström,edm,163
+user_035,4,Valiente y Libre - Acústico,Funambulista,latin,25
+user_035,5,Rocket Man,Mile Twelve,r&b,112
+user_035,6,No Discussion,A.Heard,r&b,173
+user_035,7,Thrive (The nightSHIFT Remix),Casting Crowns,edm,154
+user_035,8,Knockin' da Boots,H-Town,r&b,149
+user_035,9,Lost,ILLENIUM,edm,138
+user_035,10,Tech Noir,Gunship,pop,85
+user_036,1,Look At Me,Suvenir,latin,57
+user_036,2,Get Away,Bobby Brown,r&b,176
+user_036,3,Your Body's Callin',R. Kelly,r&b,188
+user_036,4,Molly,Cedric Gervais,edm,85
+user_036,5,Hectic,Vikström,edm,66
+user_036,6,Samurai (feat. Big Soto),Lit Killah,rap,72
+user_036,7,Bum Bum Tam Tam - Kura Remix,MC Fioti,edm,106
+user_036,8,Jasey Rae,All Time Low,pop,38
+user_036,9,Devil’s Den 鬼,October Ends,rock,176
+user_036,10,Youngblood,5 Seconds of Summer,pop,170
+user_037,1,Voodoo,DVBBS,edm,122
+user_037,2,Special Eyes,Xavier Omär,r&b,85
+user_037,3,Afloat,Kupla,rap,197
+user_037,4,Ley De Newton,Beatriz Luengo,latin,23
+user_037,5,La La La,De La Soul,r&b,7
+user_037,6,Halo,Beyoncé,r&b,122
+user_037,7,Grindin',Clipse,rap,164
+user_037,8,Blah Blah Blah,Armin van Buuren,edm,149
+user_037,9,Entre La Playa Ella Y Yo (feat. Vat 18k),Big Yamo,latin,30
+user_037,10,Waves,Alborn,rock,23
+user_038,1,Poison,Bell Biv DeVoe,r&b,59
+user_038,2,Hot Pearl C (feat. N’Dambi),RC & The Gritz,r&b,134
+user_038,3,Sé Que Te Duele,Alejandro Fernandez,latin,72
+user_038,4,Provócame,Chayanne,latin,38
+user_038,5,GIVENCHY,Chip Charlez,latin,94
+user_038,6,I Got the Keys (feat. Jay-Z & Future),DJ Khaled,rap,22
+user_038,7,Collateral Damage,Burna Boy,r&b,67
+user_038,8,"Doo uap, doo uap, doo uap - Radio edit",Gabin,edm,99
+user_038,9,Yo Tengo un Maldito Flow,"Drako ""El Principe""",latin,77
+user_038,10,Smoke On The Water - Remastered 2012,Deep Purple,rock,45
+user_039,1,Ginza,J Balvin,latin,144
+user_039,2,Who Are You,The Who,rock,185
+user_039,3,Quiero Bailar,Ivy Queen,latin,82
+user_039,4,The Back Seat Of My Car,Paul McCartney,rock,161
+user_039,5,How Long,Charlie Puth,pop,172
+user_039,6,Una Noche Más,Mariah,latin,140
+user_039,7,All In My Head (Flex) (feat. Fetty Wap),Fifth Harmony,pop,7
+user_039,8,Take It All,Sawyer Fredericks,pop,175
+user_039,9,Birds Fly (Whisper to a Scream),The Icicle Works,rock,146
+user_039,10,Careless,Coastal,rap,81
+user_040,1,Муси Пуси 2 - Fenomenbeats,Сережа Местный,rap,31
+user_040,2,Home Sweet Home,Mötley Crüe,rock,39
+user_040,3,La Vida Me Hizo Cabron,C-Kan,rap,72
+user_040,4,Say My Name - Remix Edit,ODESZA,latin,34
+user_040,5,Libella Swing,Parov Stelar,edm,32
+user_040,6,I'm a Mess - Acoustic,Bebe Rexha,pop,195
+user_040,7,Tachyon,Comedy of Errors,rock,146
+user_040,8,No Le Temas a el Beat,Trebol Clan,latin,44
+user_040,9,Shake It,Tujamo,edm,74
+user_040,10,Pegaito a la Pared (feat. Plan B) - Remix,Tego Calderon,latin,77
+user_041,1,Kryptonite,Pickin' On Series,r&b,58
+user_041,2,Naughty - Klaas Remix,John Morley,edm,188
+user_041,3,Mercy,Shawn Mendes,r&b,92
+user_041,4,Marijuano Locos (Stoned Raiders) - Spanish Edit,Cypress Hill,rap,57
+user_041,5,Motownphilly,Boyz II Men,r&b,180
+user_041,6,Хасла,Бардак,rap,167
+user_041,7,All Of The People,Panama Wedding,pop,72
+user_041,8,(I Can't Get No) Satisfaction - Mono Version / Remastered 2002,The Rolling Stones,rock,134
+user_041,9,Pretty Girl - Cheat Codes X CADE Remix,Maggie Lindemann,pop,130
+user_041,10,Intro,The xx,pop,69
+user_042,1,Barrel Roll,Feed Me,edm,18
+user_042,2,Everything I Do - Folamour Jazzy Revibe,Guri,edm,28
+user_042,3,You Know What It Is (feat. Wyclef Jean),T.I.,rap,167
+user_042,4,Rivers,Thomas Jack,latin,113
+user_042,5,Life Is Good (feat. Drake),Future,latin,75
+user_042,6,Fallen Leaves,Billy Talent,rock,16
+user_042,7,Can't Help the Way,Foley,pop,5
+user_042,8,I've Changed,Asher Knight,edm,90
+user_042,9,Hey Little Girl,ICEHOUSE,pop,38
+user_042,10,Highway to Hell,AC/DC,rock,168
+user_043,1,You Ain't Seen Nothing Yet,Bachman-Turner Overdrive,rock,46
+user_043,2,6 Minutes (feat. Lil' Wayne & Fabolous),Cassidy,rap,194
+user_043,3,Who I Am,Danny Boone,rap,118
+user_043,4,The King (with Dzeko),Dimitri Vangelis & Wyman,edm,146
+user_043,5,A Hard Rain's A-Gonna Fall,Bob Dylan,rock,185
+user_043,6,When my love is safe (feat. Michael Manring),Marco Maggiore,latin,114
+user_043,7,Phoenix,Blasterjaxx,edm,148
+user_043,8,Smokeloud,Millennium Jazz Music,rap,7
+user_043,9,Do You Everynite,Joe Public,r&b,33
+user_043,10,No Superstar - Radio Mix,Remady,edm,24
+user_044,1,Turn It Up,Armin van Buuren,edm,181
+user_044,2,That Smiling Face,Camouflage,latin,43
+user_044,3,Fancy,Iggy Azalea,pop,144
+user_044,4,Land of the Free,Joey Bada$$,r&b,14
+user_044,5,Desnuda,Ricardo Arjona,latin,99
+user_044,6,Little Things - Main,India.Arie,r&b,154
+user_044,7,Helpless - Interlude,MALIA,r&b,146
+user_044,8,De México el Auténtico,Cartel De Santa,rap,42
+user_044,9,Running Out,Matoma,pop,115
+user_044,10,Looking For Sunshine - Original Mix,Yeah Boy,pop,37
+user_045,1,The Second You Sleep,Saybia,rock,83
+user_045,2,VIBEZ,DaBaby,rap,98
+user_045,3,Get Low - Street,Lil Jon & The East Side Boyz,r&b,15
+user_045,4,Etnia,Visage Music,edm,96
+user_045,5,Pinball Wizard - Original Album Version,The Who,rock,58
+user_045,6,If I Can't Have You,Shawn Mendes,latin,179
+user_045,7,Rhiannon,Fleetwood Mac,rock,68
+user_045,8,Don't Be Afraid - Sex You Down Some Mo' Version,Aaron Hall,r&b,175
+user_045,9,1979 - Remastered 2012,The Smashing Pumpkins,rock,31
+user_045,10,Пидарасия,Yarmak,rap,95
+user_046,1,Mayores,Becky G,latin,148
+user_046,2,Come With Me,Shai,r&b,109
+user_046,3,Need U,DVBBS,pop,163
+user_046,4,The Dayz,Jamie Jones,r&b,196
+user_046,5,"It Must Have Been Love - From the Film ""Pretty Woman""",Roxette,rock,44
+user_046,6,"Promocional, Pt. 1 / God Level",Kaiser,latin,65
+user_046,7,Exposure,Nash Hawkins,edm,46
+user_046,8,Weather,Ralph,pop,50
+user_046,9,Mirrors,Justin Timberlake,latin,110
+user_046,10,Espelho Meu - Ao Vivo,Henrique & Diego,edm,11
+user_047,1,I'm Just a Kid,Simple Plan,pop,193
+user_047,2,They Know (Dey Know),Shawty Lo,rap,90
+user_047,3,Sit Back,IAMDDB,r&b,110
+user_047,4,Ain't No Grave,Bryan Boliver,pop,176
+user_047,5,I See You,Prefekt,edm,193
+user_047,6,tonite,LCD Soundsystem,pop,68
+user_047,7,Don't Rock the Boat - Bart & Baker Remix,Skeewiff,edm,73
+user_047,8,Sirius,Cityzen,edm,45
+user_047,9,Ayy Ladies,Travis Porter,rap,184
+user_047,10,HIT THE LOTTO,GAWVI,edm,32
+user_048,1,get away,una schram,r&b,14
+user_048,2,Feel It,Charlie Who?,edm,125
+user_048,3,Come On To Me (feat. Sean Paul),Major Lazer,edm,61
+user_048,4,Without You,Promoting Sounds,rap,56
+user_048,5,Tadow,Masego,r&b,122
+user_048,6,MIDDLE CHILD,J. Cole,r&b,94
+user_048,7,I Care About You,Babyface,r&b,83
+user_048,8,Celebration (feat. Ky-Mani Marley),Maffio,latin,63
+user_048,9,Eternamente Amor,Su Presencia,latin,62
+user_048,10,Some Way,NAV,r&b,11
+user_049,1,Me and My Guitar,Tep No,pop,54
+user_049,2,South of the Border (feat. Camila Cabello & Cardi B) - Andy Jarvis Remix,Ed Sheeran,pop,107
+user_049,3,BADU,Phay,rap,89
+user_049,4,One True House,AW,latin,76
+user_049,5,Letting Go,Hogland,latin,22
+user_049,6,Thirteen,Vivillain,rock,76
+user_049,7,Мне бы в небо (feat. Руслан Черный),StaFFord63,rap,94
+user_049,8,Soul Revelation,Nicola Conte,r&b,169
+user_049,9,On Bended Knee,Boyz II Men,r&b,135
+user_049,10,Baila Baila Baila,Ozuna,latin,107
+user_050,1,Seasons (Waiting On You),Future Islands,r&b,142
+user_050,2,VOX,Our Psych,edm,89
+user_050,3,Fall in the Fall,Jelly Roll,rap,12
+user_050,4,Identical (feat. Yeah Boy),Next Habit,edm,34
+user_050,5,Stop It,FISHER,edm,71
+user_050,6,Nadie me ama como tú,T-Bone,latin,50
+user_050,7,Shannon,Henry Gross,rock,153
+user_050,8,Floor Seats,A$AP Ferg,rap,72
+user_050,9,Shelter,Dorothy,rock,14
+user_050,10,Black Crow - Acoustic,Louis Baker,r&b,32
+user_051,1,"I""ll Take Rock",FknRock!,rock,116
+user_051,2,No Weapon,Fred Hammond,r&b,93
+user_051,3,I Think I Luv Her,Tyla Yaweh,r&b,191
+user_051,4,You're The Reason Why,Aaron Taylor,r&b,85
+user_051,5,"I Wanna Be Down (feat. Queen Latifah, Yoyo & McLyte) - Remix",Brandy,r&b,116
+user_051,6,Is This Love,Luck Wallace,pop,160
+user_051,7,Childs Play (feat. Chance the Rapper),SZA,r&b,135
+user_051,8,Can't Breathe,Fefe Dobson,pop,34
+user_051,9,Don't Start Now,Dua Lipa,pop,103
+user_051,10,Heart (Samuraii Remix),Stonefox,pop,152
+user_052,1,Happy Together,The Turtles,rock,70
+user_052,2,Sharp Dressed Man - 2008 Remaster,ZZ Top,rock,16
+user_052,3,Be Honest (feat. Burna Boy),Jorja Smith,r&b,186
+user_052,4,FatMan,Jesse Rose,edm,116
+user_052,5,Dance Monkey,Tones and I,r&b,5
+user_052,6,You & Me - Flume Remix,Disclosure,rap,138
+user_052,7,I Wanna Love You,Akon,rap,142
+user_052,8,That's What I Like,Bruno Mars,pop,180
+user_052,9,Doin’ Dirt,Maroon 5,pop,189
+user_052,10,Mr. Vain,Culture Beat,pop,194
+user_053,1,Here Come the Horns,Delinquent Habits,rap,176
+user_053,2,Did I Do Something Wrong?,Bex,pop,55
+user_053,3,La Bamba - 45 Version,Los Lobos,rock,98
+user_053,4,bouquet of balloons,biosphere,rap,115
+user_053,5,Zhong,Chocolate Puma,edm,22
+user_053,6,I Don't Care (feat. Robin Valo),Ummet Ozcan,edm,175
+user_053,7,The March Of The Black Queen - 2011 Mix,Queen,rock,89
+user_053,8,Chemia,BLACHA,rap,164
+user_053,9,Lucy in the Sky With Diamonds,Bill Evans,r&b,85
+user_053,10,Blackbird,Sam Feldt,latin,174
+user_054,1,Fantasias - Unplugged,Rauw Alejandro,latin,36
+user_054,2,John Doe featuring MZ Lelee,Public Announcement,r&b,189
+user_054,3,Callaita,Bad Bunny,latin,81
+user_054,4,Rescate,Alexis y Fido,latin,134
+user_054,5,Wait For You,Sick Individuals,edm,84
+user_054,6,Madness,Royse,latin,175
+user_054,7,Yo No Te Pido la Luna,Javiera Mena,pop,109
+user_054,8,Share My World,Mary J. Blige,r&b,88
+user_054,9,Argent sale,La Fouine,r&b,108
+user_054,10,Supernatural (feat. Anjulie),Boombox Cartel,rap,183
+user_055,1,Paradise City,Guns N' Roses,pop,146
+user_055,2,Sittin' Up In My Room,Brandy,r&b,37
+user_055,3,S&M,Rihanna,edm,54
+user_055,4,Vivir,Gepe,pop,112
+user_055,5,Breakdown Cover,Barney Artist,r&b,175
+user_055,6,Ace - Radio Edit,Rewind,latin,102
+user_055,7,1998 (mam to we krwi),Bedoes,rap,178
+user_055,8,Prometiste Amarme (Remix),Yariel,latin,196
+user_055,9,The Stars Are Mine,Chocolate Puma,edm,49
+user_055,10,Genie In a Bottle,Christina Aguilera,pop,162
+user_056,1,World At Our Feet - Deorro Remix,Timmy Trumpet,edm,82
+user_056,2,Blurry,Puddle Of Mudd,rock,108
+user_056,3,40 Bandz,Ducko McFli,rap,145
+user_056,4,Forever,NLE Choppa,r&b,5
+user_056,5,Crystals,Of Monsters and Men,pop,82
+user_056,6,Tell Me,Groove Theory,r&b,78
+user_056,7,Avanza,Lacandona Social Sound,latin,58
+user_056,8,Cosmosurfing,Elea,edm,115
+user_056,9,Life Time Warranty,Cyberbully Mom Club,pop,153
+user_056,10,Tear Me Down (feat. Philip Rustad),Davai,pop,160
+user_057,1,Creed Of The Greedier,La Coka Nostra,rap,87
+user_057,2,Ever After,dvine,latin,124
+user_057,3,"River - Recorded At RAK Studios, London",Sam Smith,r&b,118
+user_057,4,looking around at the sky.,SAND&SEA,pop,118
+user_057,5,Futsal Shuffle 2020,Lil Uzi Vert,r&b,177
+user_057,6,Tell Me You Love Me,Demi Lovato,r&b,59
+user_057,7,Panda,Desiigner,rap,135
+user_057,8,Left Right,Hardwell,edm,126
+user_057,9,Mistakes,Mike Hawkins,rap,193
+user_057,10,Watermelon Sugar,Harry Styles,edm,48
+user_058,1,Everybody Clap,Dimitri Vegas & Like Mike,edm,26
+user_058,2,Express Yourself,N.W.A.,rap,77
+user_058,3,Rare,Selena Gomez,pop,136
+user_058,4,I Don't Care (with Justin Bieber),Ed Sheeran,latin,174
+user_058,5,Hot (Remix) [feat. Gunna and Travis Scott],Young Thug,latin,167
+user_058,6,Faneto,Chief Keef,rap,163
+user_058,7,R U Mine (SteLouse Remix),ROZES,pop,90
+user_058,8,Bad Bad News,Leon Bridges,r&b,28
+user_058,9,Should I Stay or Should I Go - Remastered,The Clash,rock,197
+user_058,10,Believe,Cher,pop,65
+user_059,1,Something Shiny - Radio Edit,Tom Noize,edm,84
+user_059,2,No Me Arrepiento,Jotacé,latin,62
+user_059,3,If It Isn't Love,New Edition,r&b,55
+user_059,4,Goodies,Ciara,r&b,42
+user_059,5,Vivir Mi Vida,Marc Anthony,latin,11
+user_059,6,Sunshine,ARTY,edm,16
+user_059,7,My Gang,Chester Nebro,rap,67
+user_059,8,Me Against The World - Album Version (Edited),2Pac,rap,126
+user_059,9,One Look - Axwell vs Dimitri Vegas & Like Mike Remix,David Tort,edm,161
+user_059,10,Pass Me Over,Anthony Hamilton,r&b,23
+user_060,1,Paranoia,Frijo,rap,111
+user_060,2,Confetti,Big K.R.I.T.,r&b,166
+user_060,3,When I Was Your Man,Bruno Mars,latin,152
+user_060,4,romance361,iann dior,rap,54
+user_060,5,I Beg Your Pardon (I Never Promised You a Rose Garden),Kon Kan,rock,188
+user_060,6,Donde Estas Corazon,Shakira,latin,183
+user_060,7,Listen To What The Man Said - Remastered 2014,Wings,rock,103
+user_060,8,Derp,Bassjackers,edm,131
+user_060,9,Give It All,Rise Against,rock,107
+user_060,10,One Thing,San Holo,edm,67
+user_061,1,The Cat Came Back - Bdd Remix Edit,Luca Lento,edm,172
+user_061,2,I Ain't Mad At Cha,2Pac,rap,181
+user_061,3,Baba O'Riley,The Who,rock,6
+user_061,4,Perfect,Brooke Alexx,pop,197
+user_061,5,Wish You Were Here,Pink Floyd,rock,32
+user_061,6,A Flicker Of Hope,Wynardtage,pop,113
+user_061,7,Let's Love Dance Tonight (Danny Krivit Edit),Gary's Gang,edm,61
+user_061,8,Feel It Still,Portugal. The Man,r&b,50
+user_061,9,Falling Like The Stars,James Arthur,r&b,183
+user_061,10,Insanity,Quiet Riot,rock,137
+user_062,1,Change My Heart,Ummet Ozcan,edm,17
+user_062,2,Gasolina,Daddy Yankee,latin,147
+user_062,3,NO HALO,BROCKHAMPTON,rap,68
+user_062,4,Groove Me,Guy,r&b,36
+user_062,5,I'm Cool - No Rap Version,Anthony Hamilton,r&b,121
+user_062,6,Calavera,Hardwell,edm,39
+user_062,7,You Don't Want Love,Heikki L,pop,123
+user_062,8,Every Little Step,Bobby Brown,r&b,175
+user_062,9,Can't Stop Me (feat. Shermanology),Afrojack,edm,140
+user_062,10,Forever,Tory Lanez,rap,148
+user_063,1,Jump - 2004 Remaster,Van Halen,rock,86
+user_063,2,Proxima Centaury,Karkara,rock,198
+user_063,3,"Sweet, Sweet Spirit",Gods Property,r&b,118
+user_063,4,Royal Flush (feat. André 3000 & Raekwon),Big Boi,rap,161
+user_063,5,Omega,KaZo,edm,189
+user_063,6,Pa Mí - Remix,Dalex,rap,134
+user_063,7,Bossanova,Lil Tecca,rap,114
+user_063,8,Wah-Wah,George Harrison,rock,145
+user_063,9,In Your Dreams - Main Version - Explicit,OutKast,pop,119
+user_063,10,Don't Come Close,Yeasayer,pop,45
+user_064,1,Asesina - Original mix,Brytiago,latin,126
+user_064,2,Chained To The Rhythm,Katy Perry,pop,120
+user_064,3,Don't Leave Me Alone (feat. Anne-Marie),David Guetta,edm,71
+user_064,4,Alive,Krewella,edm,197
+user_064,5,Señorita,Shawn Mendes,pop,68
+user_064,6,get warmer,BROCKBEATS,latin,168
+user_064,7,Bailando Fue,Andy Rivera,latin,75
+user_064,8,Got Me Loving You,Cheree,latin,138
+user_064,9,Typhoon - Original Mix,Julian Calor,edm,129
+user_064,10,Poco A Poco,Luis Fonsi,latin,165
+user_065,1,Too Much,Tora,pop,75
+user_065,2,Hurts So Good,Astrid S,pop,117
+user_065,3,Call My Name - Remix,YUTO,pop,24
+user_065,4,Break on Through (To the Other Side),The Doors,rock,187
+user_065,5,Don’t You Want My Love,Moodymann,edm,78
+user_065,6,Chlorine,Twenty One Pilots,pop,65
+user_065,7,Thinking About You,Rave Radio,edm,74
+user_065,8,La Lola,Krazyp,latin,90
+user_065,9,Bounce,Kura,edm,86
+user_065,10,Stay,David Guetta,edm,143
+user_066,1,Whine Up,Nicky Jam,latin,40
+user_066,2,Turn This Mutha Out,MC Hammer,rap,43
+user_066,3,Gettin' Jiggy Wit It,Will Smith,pop,64
+user_066,4,Blame,Ekali,rap,103
+user_066,5,SpottieOttieDopaliscious,OutKast,rap,182
+user_066,6,The Rest Will Follow,Ludvigsson,latin,44
+user_066,7,Vacaciones - Remix,Wisin,latin,185
+user_066,8,So Much in Love,All-4-One,r&b,59
+user_066,9,Killing Me Softly With His Song,Fugees,r&b,21
+user_066,10,När solen går ner,AKI,rap,111
+user_067,1,I Know You - Vigiland Remix,Craig David,pop,89
+user_067,2,Why We Lose,Cartoon,edm,143
+user_067,3,"Like Father, Like Son",Struggle Jennings,rap,124
+user_067,4,Pa' Brillar,Lucho SSJ,rap,111
+user_067,5,Asesina - Remix,Brytiago,latin,20
+user_067,6,Night Feelings,Man Overboard,pop,57
+user_067,7,Io sono qui,Salmo,rap,112
+user_067,8,Shine,Lil Wayne,rap,104
+user_067,9,Detente,Mike Bahía,latin,154
+user_067,10,Rhythm,TV Noise,edm,183
+user_068,1,Dueles,Jesse & Joy,latin,200
+user_068,2,Summertime,Musqitone,rap,152
+user_068,3,If I'm Not Your Lover,Al B. Sure!,r&b,102
+user_068,4,Im Ok,Lisa Shaw,r&b,127
+user_068,5,Game Over,Lil' Flip,rap,6
+user_068,6,"What's The Frequency, Kenneth?",R.E.M.,rock,95
+user_068,7,High On Life (feat. Bonn),Martin Garrix,edm,81
+user_068,8,Crew Love,Drake,r&b,197
+user_068,9,Things Done Changed - 2005 Remaster,The Notorious B.I.G.,rap,104
+user_068,10,Power,Rapsody,rap,112
+user_069,1,Bitch Better Have My Money,Rihanna,r&b,196
+user_069,2,We're An American Band,Grand Funk Railroad,rock,193
+user_069,3,Giveme more - Original Mix,J. Nandez,edm,144
+user_069,4,Up All Night,Khalid,r&b,159
+user_069,5,Wild,YZKN,rap,61
+user_069,6,Move on Now,Hard-FI,rock,129
+user_069,7,Here With Me,Mada,latin,61
+user_069,8,she,Hayley Kiyoko,pop,74
+user_069,9,Muerte En Hawaii,Pau Sotomayor,latin,116
+user_069,10,Nuisance,Tafi,rap,129
+user_070,1,Homerun (Intro),Paulo Londra,rap,104
+user_070,2,Groove Me,Guy,r&b,91
+user_070,3,Hell on Earth (Front Lines),Mobb Deep,rap,176
+user_070,4,Porfa,Feid,rap,178
+user_070,5,Jane,Jefferson Starship,rock,108
+user_070,6,I'm Not Over (Radio Edit) [feat. Tash],Hellberg,edm,190
+user_070,7,Bia' Bia',Lil Jon,rap,47
+user_070,8,Calling (Lose My Mind) - Radio Edit,Sebastian Ingrosso,edm,124
+user_070,9,What You Don't Do - Tom Misch Remix,Lianne La Havas,r&b,37
+user_070,10,Now That You're Gone,Avazesa,edm,164
+user_071,1,Painkiller,Ruel,r&b,11
+user_071,2,Don't Bring Me Down,Electric Light Orchestra,r&b,105
+user_071,3,Twisted,Keith Sweat,r&b,156
+user_071,4,Players,Brian Chundro,latin,149
+user_071,5,Princes Of The Universe,Queen,rock,174
+user_071,6,Foda Que Ela É Linda,3030,r&b,11
+user_071,7,Red White and Blue Jeans,Upchurch,rap,26
+user_071,8,King And Lionheart,Of Monsters and Men,pop,169
+user_071,9,Little Piece of My Heart,John Hartford,r&b,114
+user_071,10,Fogo (feat. Julimar Santos),Garmiani,edm,39
+user_072,1,On & On,Alok,edm,123
+user_072,2,Despertar,Sasha Sokol,latin,51
+user_072,3,Levantando Bandera,Remik Gonzalez,rap,17
+user_072,4,Thriller,Michael Jackson,pop,71
+user_072,5,Friday (feat. Mané Fernandes),Farnell Newton,r&b,102
+user_072,6,My Happy Ending,Avril Lavigne,rock,88
+user_072,7,Rather Be (feat. Jess Glynne),Clean Bandit,pop,59
+user_072,8,Azul,Cristian Castro,latin,121
+user_072,9,Zun Da Da,Zion,latin,88
+user_072,10,Give Me Everything,Pitbull,pop,91
+user_073,1,Infinite,Silverstein,rock,102
+user_073,2,Forget,Twin Shadow,pop,76
+user_073,3,Misery,Eva Under Fire,rock,197
+user_073,4,Por Eso Vine,Paulo Londra,latin,112
+user_073,5,The Noise Inside My Head,Assemblage 23,pop,69
+user_073,6,"The Rain, The Park & Other Things - Single Version",The Cowsills,rock,25
+user_073,7,Me and You,Laura Marano,pop,125
+user_073,8,Suavemente,Elvis Crespo,latin,9
+user_073,9,Put On,Jeezy,rap,196
+user_073,10,Piledriver Waltz,Arctic Monkeys,rock,143
+user_074,1,Candy Rain,Soul For Real,r&b,94
+user_074,2,Don't Tell 'Em,Jeremih,rap,62
+user_074,3,November Blue,オメガトライブ,rock,171
+user_074,4,Digging My Own Grave,Escape the Fate,rock,22
+user_074,5,Cutting Shapes,Don Diablo,pop,171
+user_074,6,NEGOCIANDO POR TIEMPO (prod. SHIGANT-G),Ysy A,rap,15
+user_074,7,Ven Conmigo,Redimi2,latin,198
+user_074,8,Timebomb,WALK THE MOON,pop,12
+user_074,9,Jackie Chan,Tiësto,pop,68
+user_074,10,Cotton Eye Joe,Rednex,pop,56
+user_075,1,Alles,COMPUTER DATA,pop,10
+user_075,2,HIGHEST IN THE ROOM,Travis Scott,rap,164
+user_075,3,Magical,Newclaess,edm,44
+user_075,4,Bleib auf dem Teppich,Ufo361,rap,66
+user_075,5,Piel Morena,Thalía,latin,37
+user_075,6,Come Undone,Duran Duran,rock,126
+user_075,7,Cántalo,Ricky Martin,latin,176
+user_075,8,Electric,Influence Music,pop,34
+user_075,9,Underdog,Alicia Keys,latin,149
+user_075,10,Where Would You Be,Yaw,r&b,60
+user_076,1,Say Amen (Saturday Night),Panic! At The Disco,rock,184
+user_076,2,Mátenme Porque Me Muero,Caifanes,rock,70
+user_076,3,City Aya,Renato S,latin,99
+user_076,4,Oops!... I Did It Again,why mona,rap,47
+user_076,5,Still,Geto Boys,rap,160
+user_076,6,Summertime Sadness (Lana Del Rey Vs. Cedric Gervais) - Cedric Gervais Remix,Lana Del Rey,r&b,160
+user_076,7,Un autre que moi,Fishbach,pop,196
+user_076,8,Light It Up (feat. Nyla & Fuse ODG) [Remix],Major Lazer,edm,188
+user_076,9,Algo Musical,Ñejo & Dalmata,latin,34
+user_076,10,Break Every Chain (Reyer Remix),Reyer,edm,46
+user_077,1,Mala,Elettra Lamborghini,latin,32
+user_077,2,You Are Everything,Dru Hill,r&b,153
+user_077,3,Enemies (feat. DaBaby),Post Malone,rap,11
+user_077,4,Un Minutito,Aleman,rap,84
+user_077,5,Panda,Desiigner,pop,152
+user_077,6,7/11,Beyoncé,pop,178
+user_077,7,Glad You Came,VIZE,edm,101
+user_077,8,御伽の街,DAOKO,pop,106
+user_077,9,Loyal (feat. Drake),PARTYNEXTDOOR,rap,188
+user_077,10,Under Control (feat. Hurts),Calvin Harris,edm,55
+user_078,1,Sama-Sama,Alamid,rock,156
+user_078,2,Shoot Him Down,Alice Francis,edm,181
+user_078,3,Me Niego (feat. Ozuna & Wisin),Reik,latin,165
+user_078,4,Music Sounds Better With You,MoodBlast,edm,67
+user_078,5,Certainly,Erykah Badu,r&b,31
+user_078,6,Star,Gary Clark Jr.,r&b,183
+user_078,7,Ay Mi Dios,IAmChino,latin,82
+user_078,8,My Lost Love,Jonelle,latin,180
+user_078,9,Stuck In The Middle With You,Stealers Wheel,rock,158
+user_078,10,Turn Me On (feat. Vula),Riton,edm,35
+user_079,1,Go Crazy - Remix,Jeezy,rap,149
+user_079,2,No More Rain (In This Cloud),Angie Stone,r&b,15
+user_079,3,911 / Mr. Lonely (feat. Frank Ocean & Steve Lacy),"Tyler, The Creator",r&b,93
+user_079,4,melancholyism.,Super Whatevr,pop,141
+user_079,5,Rather Be (feat. Jess Glynne),Clean Bandit,pop,114
+user_079,6,Shine on You Crazy Diamond,Kendra Morris,r&b,174
+user_079,7,Something Good,Paul Haig,pop,99
+user_079,8,Trap Trap Trap,Rick Ross,rap,22
+user_079,9,Light Me Up,Matisse & Sadko,edm,134
+user_079,10,Don't Leave Me Lonely - Purple Disco Machine Remix,Mark Ronson,pop,170
+user_080,1,Enough,GOT7,edm,8
+user_080,2,Hola Que Tal,J Balvin,latin,112
+user_080,3,Buying Time,Lucky Daye,r&b,130
+user_080,4,Full Of Smoke,Christión,r&b,32
+user_080,5,Peta (feat. Meek Mill),Roddy Ricch,r&b,115
+user_080,6,If You Dont Want Me,T.K. Soul,rap,97
+user_080,7,Shine On (Heiko & Maiko's Gute Laune Radio Edit),Sunloverz,edm,167
+user_080,8,Morseton 2.0 (Elektro Pop Cut),Heiko & Maiko,edm,122
+user_080,9,Alive,henrikz,pop,186
+user_080,10,Ven Bailalo,Angel Y Khriz,latin,44
+user_081,1,Nothing On You (feat. Paulo Londra & Dave),Ed Sheeran,latin,50
+user_081,2,You Know I'm No Good,Amy Winehouse,r&b,192
+user_081,3,The Bomb,All-4-One,r&b,138
+user_081,4,Radość,Tymek,rap,171
+user_081,5,Dile,Don Omar,latin,74
+user_081,6,Can't You See (feat. The Notorious B.I.G.),Total,r&b,162
+user_081,7,Habits (Stay High) - Hippie Sabotage Remix,Tove Lo,pop,142
+user_081,8,Hey There Delilah,Plain White T's,rock,128
+user_081,9,REALIZE,LEVEREVE,rock,124
+user_081,10,Movement,Lylos,latin,116
+user_082,1,Coast to Coast,CASIOPEA,rock,192
+user_082,2,Que Calor (feat. J Balvin & El Alfa),Major Lazer,latin,156
+user_082,3,Down To This,Chuckie,edm,73
+user_082,4,No Entiendes La Onda (How I Could Just Kill A Man) - Spanish Edit,Cypress Hill,latin,87
+user_082,5,A Storm On A Summers Day,Full Crate,r&b,67
+user_082,6,Way Back (feat. Cozi Zuehlsdorff),Vicetone,edm,27
+user_082,7,Layaway,Alexander Lewis,pop,76
+user_082,8,Perriando,Reykon,latin,120
+user_082,9,These Days,Manwolves,r&b,67
+user_082,10,Answer to Love,Dexter,pop,197
+user_083,1,The Lion Roars,Stephen Marley,rap,150
+user_083,2,Easy Love,Sigala,latin,161
+user_083,3,You're Everything,Sunny Hawkins,r&b,176
+user_083,4,Me Niego (feat. Ozuna & Wisin),Reik,latin,102
+user_083,5,One Kiss (with Dua Lipa),Calvin Harris,pop,91
+user_083,6,Nana,J Alvarez,latin,12
+user_083,7,Brighter (feat. Jeff Sontag & I Am Lightyear) [Radio Edit],Two Friends,edm,131
+user_083,8,Bad Vibes,K.Flay,pop,88
+user_083,9,Cornerstone,Benjamin Clementine,r&b,51
+user_083,10,Bloom,Troye Sivan,pop,129
+user_084,1,Adrienne,The Calling,rock,95
+user_084,2,Piano,Sugar,edm,71
+user_084,3,Man Enough,Karen Wolfe,rap,92
+user_084,4,Why We Lose,Cartoon,edm,76
+user_084,5,Tu Falta de Querer,Son Tentacion,latin,157
+user_084,6,Super Far,LANY,latin,184
+user_084,7,I Love You a Lo Vío (feat. Movimiento Original),Chystemc,latin,75
+user_084,8,Don't,Zoë Kravitz,r&b,147
+user_084,9,Wait For You - Jewelz & Sparks Remix,Dannic,edm,7
+user_084,10,Barbarism Begins at Home - 2011 Remaster,The Smiths,rock,137
+user_085,1,Back for a Fight,Falling Decibyls,edm,26
+user_085,2,Llamado de Emergencia,Daddy Yankee,latin,66
+user_085,3,Promises,Eric Clapton,rock,189
+user_085,4,"CAN'T STOP THE FEELING! (Original Song from DreamWorks Animation's ""TROLLS"")",Justin Timberlake,latin,109
+user_085,5,Una Mentira Más - Versión Salsa,Yuri,latin,130
+user_085,6,An End Has a Start,Editors,rock,147
+user_085,7,Coming Home,Citna,latin,199
+user_085,8,Virus (How About Now),Martin Garrix,edm,66
+user_085,9,Kyojin,MVGMVR,rap,181
+user_085,10,Hustla,18 Karat,rap,126
+user_086,1,Gettin' It,Too $hort,rap,187
+user_086,2,Whine Up,Nicky Jam,latin,130
+user_086,3,Place de l'étoile,Triomphe,edm,119
+user_086,4,Mirage,Nextro,rap,9
+user_086,5,Never Alone,Felix Jaehn,latin,28
+user_086,6,Raincoat - Ashworth Remix,Timeflies,edm,80
+user_086,7,"Hold Me, Thrill Me, Kiss Me",Gloria Estefan,latin,61
+user_086,8,Solo (with Rauw Alejandro),Jay Menez,latin,108
+user_086,9,Celebration,Kylie Minogue,pop,182
+user_086,10,Sweet Surrender - Radio Edit,Starkillers,edm,67
+user_087,1,Sirp,Bonez MC,rap,174
+user_087,2,Trap Back Jumpin,T.I.,rap,153
+user_087,3,Baba O'Riley,The Who,rock,99
+user_087,4,Follow God,Kanye West,r&b,126
+user_087,5,Slow Down,Selena Gomez,pop,146
+user_087,6,Life Is A Highway,Tom Cochrane,rock,140
+user_087,7,Bad Girlfriend,Theory of a Deadman,rock,93
+user_087,8,Roses - Imanbek Remix,SAINt JHN,latin,113
+user_087,9,Malibu - The Him Remix,Miley Cyrus,edm,195
+user_087,10,Drug Sick,Tommy Ice,rap,145
+user_088,1,La Joya,Javiera Mena,pop,95
+user_088,2,Stairway to Heaven - 1990 Remaster,Led Zeppelin,rock,184
+user_088,3,Hot Caliente,Jasmine Ortiz,latin,121
+user_088,4,One Day / Reckoning Song (Wankelmut Remix) [Radio Edit],Asaf Avidan & the Mojos,pop,74
+user_088,5,Stay,Zedd,pop,83
+user_088,6,If You Only Knew - Feat. Celicia Ward,Fat Pat,rap,69
+user_088,7,Wake Me Up Before You Go-Go,Wham!,pop,64
+user_088,8,Take It Easy - 2013 Remaster,Eagles,rock,35
+user_088,9,Like This,Sebastian Mateo,edm,189
+user_088,10,Love Calls - Main,Kem,r&b,54
+user_089,1,Drunken Truth,Steve Void,pop,35
+user_089,2,Raveheart - Original Mix,DVBBS,edm,195
+user_089,3,Cough Syrup,Young the Giant,pop,142
+user_089,4,"Like Father, Like Son",Struggle Jennings,rap,200
+user_089,5,Little Do You Know,Campsite Dream,latin,181
+user_089,6,Quid Pro Quo,Critic City,rock,52
+user_089,7,Secreto,Anuel AA,latin,54
+user_089,8,Cold,James Blunt,r&b,60
+user_089,9,Something Different,Zero Theorem,rock,194
+user_089,10,La Boda,Aventura,latin,128
+user_090,1,Say Yes,Floetry,r&b,190
+user_090,2,BLUE JUICE,gizmo,rap,155
+user_090,3,Rolling Stoned,Upchurch,rap,199
+user_090,4,君のハートはマリンブルー,オメガトライブ,r&b,139
+user_090,5,Hard Luck,Flight Club,rock,157
+user_090,6,Linger - Acoustic Version,The Cranberries,rock,77
+user_090,7,Let's Win,Wave Chapelle,r&b,30
+user_090,8,Viva La Vida,Coldplay,rock,54
+user_090,9,All Of The Lights,Kanye West,rap,80
+user_090,10,Memo,Young Thug,rap,63
+user_091,1,Looking Back - Walden Remix,The Only,edm,50
+user_091,2,Mocca - Remix,Lalo Ebratt,latin,82
+user_091,3,Wahre Begebenheiten (feat. AK Ausserkontrolle),18 Karat,rap,8
+user_091,4,El Taxi,Pitbull,latin,186
+user_091,5,Panzaknacka,AK Ausserkontrolle,rap,141
+user_091,6,Reversible Love,Night Tempo,r&b,37
+user_091,7,Enemies (feat. DaBaby),Post Malone,rap,75
+user_091,8,Close to Me,Alex Fosse,latin,16
+user_091,9,Humble And Kind,Tim McGraw,latin,18
+user_091,10,The Chauffeur - 2001 Remastered Version,Duran Duran,rock,146
+user_092,1,Te Quemaste,Manuel Turizo,rap,183
+user_092,2,Improv #1 (Outro) feat. Robert Glasper,Brasstracks,r&b,37
+user_092,3,Stand Still,Mary Mary,r&b,168
+user_092,4,Get By,Talib Kweli,r&b,197
+user_092,5,Ego Games - Original Mix,Flug,edm,130
+user_092,6,Cómo Dímelo,Nicki Nicole,rap,31
+user_092,7,Higher State,Shaun Frank,edm,8
+user_092,8,Badboy Sound,Diskord,edm,151
+user_092,9,You Know How We Do It - Remastered,Ice Cube,rap,77
+user_092,10,Camelot,NLE Choppa,r&b,125
+user_093,1,Misae - Radio Edit,Our Psych,edm,117
+user_093,2,Bus 572,Rodrigo Gouveia,r&b,92
+user_093,3,Sangue Ruim,NGC Daddy,rap,52
+user_093,4,Say Damn,who.am.i,edm,18
+user_093,5,Dreamin' of Love,Stevie B,latin,69
+user_093,6,China,Anuel AA,r&b,127
+user_093,7,Guerra y Hambre,Midel,rap,34
+user_093,8,Groovy George,Mike Williams,edm,21
+user_093,9,Good Thing (with Kehlani),Zedd,pop,107
+user_093,10,La Última Cena,Charles Ans,rap,130
+user_094,1,I Got A Man,Positive K,r&b,152
+user_094,2,Bones,Young Guns,rock,166
+user_094,3,Shooting Star (Remastered Album Version),Bad Company,rock,180
+user_094,4,Call On Me - Ryan Riback Remix,Starley,pop,18
+user_094,5,More Than A Feeling,Boston,rock,43
+user_094,6,Red Lights,Tiësto,pop,43
+user_094,7,Who Are You,The Who,rock,149
+user_094,8,Can't Help Falling in Love,Christian Leave,pop,82
+user_094,9,Kristall,AK Ausserkontrolle,rap,26
+user_094,10,Pop It,Tyga,rap,68
+user_095,1,Million Bucks - Violet Days Remix,Smallpools,pop,147
+user_095,2,Rap Ka Mausam,Raga,rap,200
+user_095,3,Nothing's Gonna Stop Us Now,Tamara Perez,rock,111
+user_095,4,Die For You,Red,rock,160
+user_095,5,Gold Skies - Tiësto Remix,Sander van Doorn,edm,157
+user_095,6,Hang On to Yourself - 2012 Remaster,David Bowie,rock,163
+user_095,7,How Hard I Try,filous,latin,62
+user_095,8,За 105 двор,Nurminsky,rap,138
+user_095,9,cold nights,itssvd,rap,102
+user_095,10,Rolling Stoned,Upchurch,rap,120
+user_096,1,Is It Good To You,Juice The Motion Picture Soundtrack,r&b,118
+user_096,2,Bipolar,Chris Jeday,rap,81
+user_096,3,Modern Day Cowboy,Tesla,rock,155
+user_096,4,Stay The Night - Tiesto's Club Life Remix,Zedd,edm,114
+user_096,5,Who Dat Boy (feat. A$AP Rocky),"Tyler, The Creator",r&b,83
+user_096,6,We Won't Be Alone (feat. Laura Brehm),Feint,edm,150
+user_096,7,Outlaws,Adro,rap,163
+user_096,8,Light of the Day,Werner Mill,edm,20
+user_096,9,Wanda Nara,Duki Y Neo Pistea,rap,161
+user_096,10,Trust Nobody,Cashmere Cat,edm,194
+user_097,1,SOS,McClenney,r&b,200
+user_097,2,XXX. FEAT. U2.,Kendrick Lamar,rap,58
+user_097,3,Slip,Elliot Moss,pop,165
+user_097,4,Oh Honey,RoyalT,latin,59
+user_097,5,Free Fallin',Tom Petty,rock,72
+user_097,6,Never Gonna Get Away,Refs,pop,174
+user_097,7,Ahora Es,Wisin & Yandel,latin,25
+user_097,8,Shot In The Dark,Ozzy Osbourne,rock,45
+user_097,9,Sunflower - Spider-Man: Into the Spider-Verse,Post Malone,r&b,66
+user_097,10,Respect Us,Lil Wayne,rap,49
+user_098,1,Riverside Hotel,オメガトライブ,rock,24
+user_098,2,Break 'Em Off Somethin' - Edited,Master P,rap,45
+user_098,3,First Time,Kygo,pop,5
+user_098,4,Que Passa Amigo,Tropkillaz,rap,109
+user_098,5,Cause the World Is Small,Brothers Page,rock,120
+user_098,6,Tokyo,Olly James,edm,181
+user_098,7,Talk,Coldplay,rock,157
+user_098,8,Lullaby For My Insomniac,James Blake,r&b,125
+user_098,9,Faith - Radio Edit,Blasterjaxx,edm,79
+user_098,10,Wrecking Ball,Miley Cyrus,pop,13
+user_099,1,You Are Like Nobody Else - Original Mix,Swanky Tunes,edm,78
+user_099,2,I Got Love (feat. Nate Dogg),Don Diablo,edm,185
+user_099,3,With You,Beasts With No Name,pop,77
+user_099,4,Outcast,Ontayd'artist,latin,184
+user_099,5,Hip To Be Square,Huey Lewis & The News,rock,121
+user_099,6,Candy Shop,Olympis,edm,23
+user_099,7,Chupadinha,Os Barões Da Pisadinha,edm,180
+user_099,8,Tainted Love,Soft Cell,rock,64
+user_099,9,My Sharona,The Knack,rock,72
+user_099,10,Horizon,Seven Lions,edm,165
+user_100,1,The Way You Love Me,Karyn White,r&b,174
+user_100,2,Alive,R3HAB,edm,55
+user_100,3,Toss It Up,2Pac,r&b,113
+user_100,4,Ode To My Family,The Cranberries,rock,34
+user_100,5,El Beso,Jotdog,pop,144
+user_100,6,Up & Down,Marnik,edm,62
+user_100,7,Running on Empty - 45 Version,Jackson Browne,rock,170
+user_100,8,Crazy Bitch - Original Mix,Route 94,edm,43
+user_100,9,"TRAP.N.EXPORT (feat. Duki, Ysy A & Neo Pistea)",Modo Diablo,rap,73
+user_100,10,Bells,Upchurch,rap,41
